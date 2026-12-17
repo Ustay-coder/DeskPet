@@ -198,3 +198,10 @@ says so. Report that check as "not run", never as passed.
 - Edit this block or `docs/agent/rules/` in this repository. Change them in
   agent-standards.
 <!-- /agent-standards:base -->
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+
+Follow the rules in `.mergegrade/ai-rules.md` when you write or change TypeScript or JavaScript in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
